@@ -191,7 +191,7 @@
       '<li><a href="about.html#size">Hướng dẫn chọn size</a></li>' +
       '<li><a href="about.html#care">Cách bảo quản bạc</a></li>' +
       '<li><a href="about.html#warranty">Chính sách bảo hành</a></li>' +
-      '<li><a href="account.html#orders">Tra cứu đơn hàng</a></li>' +
+      '<li><a href="account.html#track">Tra cứu đơn hàng</a></li>' +
       '<li><a href="contact.html">Liên hệ</a></li>' +
       "</ul>" +
       "</div>" +
