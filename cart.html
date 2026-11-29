@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GIỎ HÀNG | LUNORA</title>
+  <title>Giỏ hàng | LUNORA</title>
+  <link rel="icon" href="assets/images/logo/logo.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,19 +15,29 @@
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/pages.css">
 </head>
-<body>
+<body data-page="cart">
   <div id="site-header"></div>
 
   <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Trang chủ</a> / Giỏ hàng</p>
+        <h1>Giỏ hàng</h1>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container">
-        <h1>GIỎ HÀNG </h1>
+        <div id="cart-root"></div>
       </div>
     </section>
   </main>
 
   <div id="site-footer"></div>
 
+  <script src="assets/js/products-data.js"></script>
   <script src="assets/js/components.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/cart.js"></script>
 </body>
 </html>

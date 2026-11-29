@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yêu thích | LUNORA</title>
+  <link rel="icon" href="assets/images/logo/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="wishlist">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Trang chủ</a> / Yêu thích</p>
+        <h1>Sản phẩm yêu thích</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="wish-head">
+          <p id="wish-count"></p>
+          <button type="button" class="link-btn" id="wish-clear" hidden>Xóa tất cả</button>
+        </div>
+
+        <div class="product-grid" id="wish-grid"></div>
+
+        <div class="empty-state" id="wish-empty" hidden>
+          <h3>Chưa có sản phẩm yêu thích</h3>
+          <p>Bấm vào biểu tượng trái tim trên sản phẩm để lưu lại tại đây.</p>
+          <a class="btn" href="products.html">Khám phá sản phẩm</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/wishlist.js"></script>
+</body>
+</html>
