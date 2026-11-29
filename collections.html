@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BỘ SƯU TẬP MOONLIGHT | LUNORA</title>
+  <title>Bộ sưu tập Moonlight | LUNORA</title>
+  <link rel="icon" href="assets/images/logo/logo.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,19 +15,78 @@
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/pages.css">
 </head>
-<body>
+<body data-page="collections">
   <div id="site-header"></div>
 
   <main>
+    <!-- Banner -->
+    <section class="moon-hero">
+      <div class="container">
+        <span class="eyebrow">Bộ sưu tập giới hạn</span>
+        <h1>Moonlight</h1>
+        <p>Những đường nét mảnh như vầng trăng khuyết, đá moonstone ánh xanh dịu và bề mặt bạc bóng mờ, dành cho những khoảnh khắc yên tĩnh của bạn.</p>
+        <a class="btn" href="#moon-list">Xem bộ sưu tập</a>
+      </div>
+    </section>
+
+    <!-- Điểm nổi bật -->
     <section class="section">
       <div class="container">
-        <h1>BỘ SƯU TẬP MOONLIGHT</h1>
+        <div class="section-title">
+          <h2>Cảm hứng từ ánh trăng</h2>
+          <p><span id="moon-total">13</span> thiết kế trong bộ sưu tập</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature">
+            <div class="feature-icon">☾</div>
+            <h3>Trăng khuyết</h3>
+            <p>Hình ảnh vầng trăng được tinh giản thành những đường cong mềm mại, dễ đeo hằng ngày.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">◇</div>
+            <h3>Moonstone</h3>
+            <p>Viên đá moonstone ánh xanh nhẹ, gợi cảm giác của mặt trăng phản chiếu trên mặt nước.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">✦</div>
+            <h3>Bạc 925 hoàn thiện thủ công</h3>
+            <p>Bề mặt bạc bóng mờ, được đánh bóng kỹ từng chi tiết để ôm sát và êm ái trên da.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Danh sách sản phẩm Moonlight -->
+    <section class="section section--alt" id="moon-list">
+      <div class="container">
+        <div class="section-title">
+          <h2>Sản phẩm Moonlight</h2>
+          <p>Chọn món trang sức dành cho bạn</p>
+        </div>
+        <div class="chips" id="moon-chips"></div>
+        <p class="result-count" id="moon-count"></p>
+        <div class="product-grid" id="moon-grid"></div>
+      </div>
+    </section>
+
+    <!-- Lời mời -->
+    <section class="section">
+      <div class="container text-center">
+        <h2>Món quà cho người thương</h2>
+        <p class="lead">Set quà Moonlight được đóng hộp sang trọng, sẵn sàng để tặng trong những dịp đặc biệt.</p>
+        <div class="section-more">
+          <a class="btn" href="products.html?category=gift-set">Xem set quà tặng</a>
+          <a class="btn btn--outline" href="products.html">Tất cả sản phẩm</a>
+        </div>
       </div>
     </section>
   </main>
 
   <div id="site-footer"></div>
 
+  <script src="assets/js/products-data.js"></script>
   <script src="assets/js/components.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/content.js"></script>
 </body>
 </html>

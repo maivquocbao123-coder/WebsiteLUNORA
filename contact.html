@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LIÊN HỆ | LUNORA</title>
+  <title>Liên hệ | LUNORA</title>
+  <link rel="icon" href="assets/images/logo/logo.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,13 +15,115 @@
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/pages.css">
 </head>
-<body>
+<body data-page="contact">
   <div id="site-header"></div>
 
   <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Trang chủ</a> / Liên hệ</p>
+        <h1>Liên hệ</h1>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container">
-        <h1>LIÊN HỆ</h1>
+        <div class="contact-layout">
+
+          <!-- Cột trái: thông tin cửa hàng -->
+          <div>
+            <h2 class="contact-title">Chúng tôi luôn sẵn lòng lắng nghe</h2>
+            <p class="contact-lead">Bạn cần tư vấn chọn size, quà tặng hoặc hỗ trợ đơn hàng? Hãy để lại lời nhắn, LUNORA sẽ phản hồi trong vòng 24 giờ.</p>
+
+            <div class="contact-cards" id="contact-info"></div>
+
+            <!-- BẢN ĐỒ: xem hướng dẫn thay bản đồ thật ở bên dưới bài hướng dẫn -->
+            <div class="map-box">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d730.1016223983937!2d108.2096951694808!3d16.067070087757774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3142184b100fd4ab%3A0xd023002867c9ed84!2zMTMxIEhvw6BuZyBIb2EgVGjDoW0sIFRoYW5oIEtow6osIMSQw6AgTuG6tW5nIDU1MDAwMCwgVmnhu4d0IE5hbQ!5e1!3m2!1svi!2s!4v1795970814486!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+          </div>
+
+          <!-- Cột phải: form liên hệ -->
+          <div class="form-card">
+            <h3>Gửi tin nhắn</h3>
+
+            <form id="contact-form" novalidate>
+              <div class="field-row">
+                <div class="field">
+                  <label for="ct-name">Họ và tên</label>
+                  <input type="text" id="ct-name" autocomplete="name">
+                </div>
+                <div class="field">
+                  <label for="ct-phone">Số điện thoại (không bắt buộc)</label>
+                  <input type="tel" id="ct-phone" autocomplete="tel">
+                </div>
+              </div>
+              <div class="field">
+                <label for="ct-email">Email</label>
+                <input type="email" id="ct-email" autocomplete="email">
+              </div>
+              <div class="field">
+                <label for="ct-topic">Chủ đề</label>
+                <select id="ct-topic">
+                  <option>Tư vấn sản phẩm</option>
+                  <option>Đơn hàng và vận chuyển</option>
+                  <option>Bảo hành và đổi trả</option>
+                  <option>Hợp tác</option>
+                  <option>Khác</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="ct-message">Nội dung</label>
+                <textarea id="ct-message" placeholder="Bạn cần LUNORA hỗ trợ điều gì?"></textarea>
+              </div>
+              <p class="form-msg" id="contact-msg" role="alert"></p>
+              <button class="btn btn--block" type="submit">Gửi tin nhắn</button>
+            </form>
+
+            <div class="contact-success" id="contact-done" hidden>
+              <div class="success-icon">✓</div>
+              <h3>Cảm ơn <span id="contact-done-name"></span>!</h3>
+              <p>LUNORA đã nhận được tin nhắn và sẽ phản hồi qua email của bạn trong vòng 24 giờ.</p>
+              <button type="button" class="btn btn--outline" id="contact-again">Gửi tin nhắn khác</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Câu hỏi thường gặp -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-title">
+          <h2>Câu hỏi thường gặp</h2>
+          <p>Có thể bạn đang tìm câu trả lời ở đây</p>
+        </div>
+        <div class="faq">
+          <details class="acc" open>
+            <summary>Bạc 925 có bị đen không?</summary>
+            <div class="acc-body"><p>Bạc có thể xỉn dần khi tiếp xúc mồ hôi, mỹ phẩm hoặc không khí ẩm. Đây là hiện tượng tự nhiên và LUNORA đánh bóng, làm sạch miễn phí trọn đời. Xem thêm tại <a href="about.html#care"><u>Cách bảo quản bạc</u></a>.</p></div>
+          </details>
+          <details class="acc">
+            <summary>Tôi không biết mình đeo nhẫn size nào?</summary>
+            <div class="acc-body"><p>Bạn có thể tự đo theo <a href="about.html#size"><u>Hướng dẫn chọn size</u></a>. Nếu vẫn chưa chắc chắn, hãy nhắn cho LUNORA, chúng tôi sẽ tư vấn miễn phí và hỗ trợ đổi size một lần.</p></div>
+          </details>
+          <details class="acc">
+            <summary>Phí giao hàng và thời gian nhận hàng là bao lâu?</summary>
+            <div class="acc-body"><p>Giao hàng toàn quốc trong 2 đến 4 ngày làm việc. Đơn từ 500.000đ được miễn phí vận chuyển, đơn dưới mức này tính phí 30.000đ.</p></div>
+          </details>
+          <details class="acc">
+            <summary>Tôi có thể đổi trả sản phẩm không?</summary>
+            <div class="acc-body"><p>Bạn được đổi trả trong 7 ngày nếu sản phẩm lỗi hoặc không vừa size, với điều kiện sản phẩm chưa qua sử dụng và còn nguyên hộp.</p></div>
+          </details>
+          <details class="acc">
+            <summary>LUNORA có nhận khắc tên theo yêu cầu không?</summary>
+            <div class="acc-body"><p>Có. Một số mẫu có bề mặt phẳng phù hợp để khắc tên hoặc chữ cái. Hãy liên hệ để được tư vấn mẫu và thời gian hoàn thiện.</p></div>
+          </details>
+          <details class="acc">
+            <summary>Làm sao để theo dõi đơn hàng của tôi?</summary>
+            <div class="acc-body"><p>Vào mục <a href="account.html#track"><u>Tra cứu vận đơn</u></a>, nhập mã đơn hàng và số điện thoại đặt hàng để xem hành trình.</p></div>
+          </details>
+        </div>
       </div>
     </section>
   </main>
@@ -28,5 +131,8 @@
   <div id="site-footer"></div>
 
   <script src="assets/js/components.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/content.js"></script>
 </body>
 </html>
