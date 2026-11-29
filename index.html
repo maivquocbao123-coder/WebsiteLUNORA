@@ -1,42 +1,237 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LUNORA - Silver Jewelry</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUNORA - Silver Jewelry | Trang sức bạc tinh tế</title>
+    <link rel="icon" href="assets/images/logo/logo.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
 
-  <link rel="stylesheet" href="assets/css/variables.css">
-  <link rel="stylesheet" href="assets/css/base.css">
-  <link rel="stylesheet" href="assets/css/components.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
-</head>
-<body>
-  <div id="site-header"></div>
+    <link rel="stylesheet" href="assets/css/variables.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body data-page="home">
+    <div id="site-header"></div>
 
-  <main>
-    <section class="section">
-      <div class="container" style="text-align:center;">
-        <h1>LUNORA</h1>
-        <p>Nội dung trang chủ sẽ được làm ở Bước 3.</p>
-      </div>
-    </section>
-
-    <section class="section section--alt" style="min-height:60vh;">
-      <div class="container">
-        <div class="section-title">
-          <h2>Khối thử cuộn trang</h2>
-          <p>Header phải dính trên cùng khi bạn cuộn</p>
+    <main>
+      <!-- 1. HERO -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <span class="eyebrow">Moonlight Collection</span>
+            <h1>Ánh trăng trên làn bạc</h1>
+            <p>
+              Trang sức bạc 925 thiết kế tối giản, dịu dàng như ánh trăng, để
+              bạn tỏa sáng theo cách riêng.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="collections.html">Khám phá Moonlight</a>
+              <a class="btn btn--outline" href="products.html">Xem tất cả</a>
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <div id="site-footer"></div>
+      <!-- 2. DẢI CAM KẾT -->
+      <section class="perks">
+        <div class="container perks-grid">
+          <div class="perk">
+            <strong>Bạc 925</strong><span>Chất liệu cao cấp</span>
+          </div>
+          <div class="perk">
+            <strong>Miễn phí vận chuyển</strong><span>Đơn từ 500.000đ</span>
+          </div>
+          <div class="perk">
+            <strong>Bảo hành trọn đời</strong><span>Đánh bóng miễn phí</span>
+          </div>
+          <div class="perk">
+            <strong>Đổi trả 7 ngày</strong><span>Dễ dàng, nhanh chóng</span>
+          </div>
+        </div>
+      </section>
 
-  <script src="assets/js/components.js"></script>
-</body>
+      <!-- 3. DANH MỤC -->
+      <section class="section">
+        <div class="container">
+          <div class="section-title">
+            <h2>Danh mục nổi bật</h2>
+            <p>Chọn món trang sức dành cho bạn</p>
+          </div>
+          <div class="cat-grid">
+            <a
+              class="cat-tile"
+              href="products.html?category=ring"
+              style="
+                background-image: url(&quot;assets/images/banners/cat-ring.jpg&quot;);
+              "
+              ><span>Nhẫn</span></a
+            >
+            <a
+              class="cat-tile"
+              href="products.html?category=necklace"
+              style="
+                background-image: url(&quot;assets/images/banners/cat-necklace.jpg&quot;);
+              "
+              ><span>Dây chuyền</span></a
+            >
+            <a
+              class="cat-tile"
+              href="products.html?category=bracelet"
+              style="
+                background-image: url(&quot;assets/images/banners/cat-bracelet.jpg&quot;);
+              "
+              ><span>Vòng tay</span></a
+            >
+            <a
+              class="cat-tile"
+              href="products.html?category=earrings"
+              style="
+                background-image: url(&quot;assets/images/banners/cat-earrings.jpg&quot;);
+              "
+              ><span>Bông tai</span></a
+            >
+            <a
+              class="cat-tile"
+              href="products.html?category=anklet"
+              style="
+                background-image: url(&quot;assets/images/banners/cat-anklet.jpg&quot;);
+              "
+              ><span>Lắc chân</span></a
+            >
+            <a
+              class="cat-tile"
+              href="products.html?category=gift-set"
+              style="
+                background-image: url(&quot;assets/images/banners/cat-gift-set.jpg&quot;);
+              "
+              ><span>Set quà tặng</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. BÁN CHẠY -->
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section-title">
+            <h2>Bán chạy nhất</h2>
+            <p>Được yêu thích nhiều tại LUNORA</p>
+          </div>
+          <div class="product-grid" id="bestseller-grid"></div>
+          <div class="section-more">
+            <a class="btn btn--outline" href="products.html"
+              >Xem tất cả sản phẩm</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. MOONLIGHT -->
+      <section class="section">
+        <div class="container">
+          <div class="split">
+            <div
+              class="split-media split-media--moon"
+              role="img"
+              aria-label="Bộ sưu tập Moonlight"
+            ></div>
+            <div class="split-text">
+              <span class="eyebrow">Bộ sưu tập giới hạn</span>
+              <h2>Moonlight</h2>
+              <p>
+                Lấy cảm hứng từ vầng trăng khuyết và những đêm sáng trời,
+                Moonlight là bộ sưu tập của những đường nét mảnh, đá moonstone
+                ánh xanh nhẹ và bề mặt bạc bóng mờ.
+              </p>
+              <p>
+                Mỗi thiết kế đều được hoàn thiện thủ công, phù hợp để đeo hằng
+                ngày hoặc làm quà tặng.
+              </p>
+              <a class="btn" href="collections.html">Xem bộ sưu tập</a>
+            </div>
+          </div>
+          <div class="product-grid moon-grid" id="moonlight-grid"></div>
+        </div>
+      </section>
+
+      <!-- 6. CÂU CHUYỆN THƯƠNG HIỆU -->
+      <section class="section section--alt">
+        <div class="container">
+          <div class="split">
+            <div class="split-text">
+              <span class="eyebrow">Câu chuyện LUNORA</span>
+              <h2>Tinh tế trong từng chi tiết</h2>
+              <p>
+                LUNORA bắt đầu từ một niềm tin giản dị: trang sức đẹp không cần
+                phô trương. Tên thương hiệu gợi nhớ đến "Luna", mặt trăng, hình
+                ảnh của sự dịu dàng và bền bỉ.
+              </p>
+              <p>
+                Chúng tôi chọn bạc 925, giữ thiết kế tối giản và chăm chút từng
+                đường hoàn thiện, để mỗi món trang sức trở thành một phần quen
+                thuộc của bạn.
+              </p>
+              <a class="btn btn--outline" href="about.html">Tìm hiểu thêm</a>
+            </div>
+            <div
+              class="split-media split-media--story"
+              role="img"
+              aria-label="Câu chuyện thương hiệu LUNORA"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. ĐÁNH GIÁ (nội dung mẫu) -->
+      <section class="section">
+        <div class="container">
+          <div class="section-title">
+            <h2>Khách hàng nói gì</h2>
+            <p>Cảm nhận từ những người đã chọn LUNORA</p>
+          </div>
+          <div class="review-grid">
+            <div class="review">
+              <div class="review-stars">★★★★★</div>
+              <p>
+                Dây chuyền rất nhẹ và sáng, đeo cả ngày không bị ngứa. Đóng gói
+                đẹp, mình mua tặng bạn cũng rất ưng.
+              </p>
+              <cite>Minh Anh</cite>
+            </div>
+            <div class="review">
+              <div class="review-stars">★★★★★</div>
+              <p>
+                Nhẫn đúng size, thiết kế tối giản đúng gu mình. Shop tư vấn
+                nhiệt tình và giao hàng nhanh.
+              </p>
+              <cite>Thu Hà</cite>
+            </div>
+            <div class="review">
+              <div class="review-stars">★★★★★</div>
+              <p>
+                Bộ Moonlight đẹp hơn trong ảnh. Bạc có đóng dấu 925, cầm chắc
+                tay, mình sẽ ủng hộ tiếp.
+              </p>
+              <cite>Ngọc Lan</cite>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="assets/js/products-data.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/core.js"></script>
+    <script src="assets/js/pages.js"></script>
+  </body>
 </html>

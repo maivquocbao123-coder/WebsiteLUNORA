@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SẢN PHẨM | LUNORA</title>
+  <title>Sản phẩm | LUNORA</title>
+  <link rel="icon" href="assets/images/logo/logo.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,19 +15,72 @@
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/pages.css">
 </head>
-<body>
+<body data-page="products">
   <div id="site-header"></div>
 
   <main>
-    <section class="section">
+    <!-- Tiêu đề trang -->
+    <section class="page-hero">
       <div class="container">
-        <h1>SẢN PHẨM</h1>
+        <p class="breadcrumb"><a href="index.html">Trang chủ</a> / <span id="crumb-current">Sản phẩm</span></p>
+        <h1 id="page-title">Tất cả sản phẩm</h1>
+      </div>
+    </section>
+
+    <section class="section listing">
+      <div class="container">
+
+        <!-- Danh mục -->
+        <div class="chips" id="category-chips"></div>
+
+        <!-- Thanh lọc -->
+        <div class="toolbar">
+          <div class="toolbar-search">
+            <input type="search" id="filter-search" placeholder="Tìm sản phẩm (ví dụ: nhẫn, trăng, moonstone)" aria-label="Tìm sản phẩm">
+          </div>
+          <select id="filter-price" aria-label="Khoảng giá">
+            <option value="all">Mọi mức giá</option>
+            <option value="0-399999">Dưới 400.000đ</option>
+            <option value="400000-599999">400.000đ – 600.000đ</option>
+            <option value="600000-999999">600.000đ – 1.000.000đ</option>
+            <option value="1000000-0">Trên 1.000.000đ</option>
+          </select>
+          <select id="filter-sort" aria-label="Sắp xếp">
+            <option value="default">Sắp xếp: Mặc định</option>
+            <option value="price-asc">Giá tăng dần</option>
+            <option value="price-desc">Giá giảm dần</option>
+            <option value="new">Hàng mới</option>
+            <option value="name">Tên A – Z</option>
+          </select>
+          <label class="check">
+            <input type="checkbox" id="filter-moon"> Chỉ bộ Moonlight
+          </label>
+        </div>
+
+        <p class="result-count" id="result-count"></p>
+
+        <!-- Lưới sản phẩm -->
+        <div class="product-grid" id="product-grid"></div>
+
+        <!-- Không có kết quả -->
+        <div class="empty-state" id="empty-state" hidden>
+          <h3>Không tìm thấy sản phẩm phù hợp</h3>
+          <p>Hãy thử đổi từ khóa hoặc bỏ bớt bộ lọc.</p>
+          <button type="button" class="btn btn--outline" id="reset-filters">Xóa bộ lọc</button>
+        </div>
+
+        <div class="section-more">
+          <button type="button" class="btn btn--outline" id="load-more" hidden>Xem thêm sản phẩm</button>
+        </div>
       </div>
     </section>
   </main>
 
   <div id="site-footer"></div>
 
+  <script src="assets/js/products-data.js"></script>
   <script src="assets/js/components.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/pages.js"></script>
 </body>
 </html>
