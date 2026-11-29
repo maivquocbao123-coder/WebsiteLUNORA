@@ -11,13 +11,13 @@
       "Trang sức bạc 925 thiết kế tinh tế, lấy cảm hứng từ ánh trăng dịu dàng.",
     announcement:
       "Miễn phí vận chuyển cho đơn từ 500.000đ  ·  Bảo hành trọn đời",
-    address: "123 Đường Mẫu, Quận Mẫu, TP. Mẫu",
-    phone: "0900 000 000",
+    address: "131 Hoàng  Hoa Thám, Phường Thanh Khê, TP. Đà Nẵng",
+    phone: "0375 733 811",
     email: "hello@lunora.vn",
     hours: "09:00 – 21:00 (Thứ 2 – Chủ nhật)",
-    facebook: "#",
-    instagram: "#",
-    tiktok: "#",
+    facebook: "LUNORA Silver Jewelry",
+    instagram: "LUNORA Silver Jewelry",
+    tiktok: "LUNORA Silver Jewelry",
   };
 
   const NAV = [
