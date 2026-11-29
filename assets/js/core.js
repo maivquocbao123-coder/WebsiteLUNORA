@@ -2,6 +2,7 @@
   'use strict';
 
   var WISH_KEY = 'lunora_wishlist';
+  var CART_KEY = 'lunora_cart';
 
   /* ===== Tiện ích ===== */
   function formatPrice(n) {
@@ -16,21 +17,23 @@
     return '';
   }
 
-  /* ===== Yêu thích ===== */
-  function getWishlist() {
+  function readList(key) {
     try {
-      var d = JSON.parse(localStorage.getItem(WISH_KEY));
+      var d = JSON.parse(localStorage.getItem(key));
       return Array.isArray(d) ? d : [];
     } catch (e) {
       return [];
     }
   }
 
-  function saveWishlist(list) {
+  function writeList(key, list) {
     try {
-      localStorage.setItem(WISH_KEY, JSON.stringify(list));
+      localStorage.setItem(key, JSON.stringify(list));
     } catch (e) {}
   }
+
+  /* ===== Yêu thích ===== */
+  function getWishlist() { return readList(WISH_KEY); }
 
   // Trả về true nếu sau khi bấm sản phẩm đang được yêu thích
   function toggleWishlist(id) {
@@ -38,7 +41,7 @@
     var idx = list.indexOf(id);
     if (idx === -1) list.push(id);
     else list.splice(idx, 1);
-    saveWishlist(list);
+    writeList(WISH_KEY, list);
     return idx === -1;
   }
 
@@ -49,6 +52,40 @@
       btn.classList.toggle('active', on);
       btn.setAttribute('aria-pressed', on);
     });
+  }
+
+  /* ===== Giỏ hàng: [{ id, qty, size }] ===== */
+  function getCart() { return readList(CART_KEY); }
+  function saveCart(list) { writeList(CART_KEY, list); }
+
+  function addToCart(id, qty, size) {
+    var cart = getCart();
+    size = size || '';
+    var found = null;
+    cart.forEach(function (item) {
+      if (item.id === id && (item.size || '') === size) found = item;
+    });
+    if (found) found.qty = Math.min(found.qty + qty, 99);
+    else cart.push({ id: id, qty: qty, size: size });
+    saveCart(cart);
+    if (window.LUNORA && window.LUNORA.updateBadges) window.LUNORA.updateBadges();
+  }
+
+  /* ===== Thông báo nhỏ (toast) ===== */
+  var toastTimer;
+  function showToast(message) {
+    var el = document.getElementById('toast');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'toast';
+      el.className = 'toast';
+      el.setAttribute('role', 'status');
+      document.body.appendChild(el);
+    }
+    el.textContent = message;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2600);
   }
 
   /* ===== Thẻ sản phẩm ===== */
@@ -90,15 +127,25 @@
     if (!btn) return;
     e.preventDefault();
     var on = toggleWishlist(Number(btn.dataset.id));
-    btn.classList.toggle('active', on);
-    btn.setAttribute('aria-pressed', on);
+    document.querySelectorAll('.wish-btn[data-id="' + btn.dataset.id + '"]').forEach(function (b) {
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on);
+    });
     if (window.LUNORA && window.LUNORA.updateBadges) window.LUNORA.updateBadges();
   });
 
   /* ===== Xuất ra để file khác dùng ===== */
   window.LUNORA = window.LUNORA || {};
-  window.LUNORA.formatPrice = formatPrice;
-  window.LUNORA.getWishlist = getWishlist;
-  window.LUNORA.productCard = function (p) { return productCard(p); };
-  window.LUNORA.refreshWishButtons = refreshWishButtons;
+  var L = window.LUNORA;
+  L.formatPrice = formatPrice;
+  L.categoryLabel = categoryLabel;
+  L.getWishlist = getWishlist;
+  L.toggleWishlist = toggleWishlist;
+  L.refreshWishButtons = refreshWishButtons;
+  L.getCart = getCart;
+  L.saveCart = saveCart;
+  L.addToCart = addToCart;
+  L.showToast = showToast;
+  L.HEART = HEART;
+  L.productCard = function (p) { return productCard(p); };
 })();
