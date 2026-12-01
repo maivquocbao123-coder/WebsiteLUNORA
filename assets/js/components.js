@@ -280,7 +280,7 @@
     renderFooter();
     initMenu();
     initNewsletter();
-    updateBadges();
+    updateBadges(); var xs = document.createElement('script'); xs.src = 'assets/js/extras.js'; document.body.appendChild(xs);
   });
 
   // Cho các file khác (giỏ hàng, yêu thích...) gọi lại sau này
