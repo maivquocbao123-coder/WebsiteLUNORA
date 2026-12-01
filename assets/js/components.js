@@ -121,11 +121,10 @@
       "</div>" +
       '<header class="site-header">' +
       '<div class="container header-inner">' +
-      '<a class="header-logo" href="index.html" aria-label="LUNORA - Trang chủ">' +
-      '<img src="assets/images/logo/logo.png" alt="' +
-      SITE.name +
-      '">' +
-      "</a>" +
+                '<a class="header-logo" href="index.html" aria-label="LUNORA - Trang chủ">' +
+            '<img src="assets/images/logo/logo.png" alt="' + SITE.name + '">' +
+            '<span class="brand-text"><strong>LUNORA</strong><small>Silver Jewelry</small></span>' +
+          '</a>' +
       '<nav class="nav" id="main-nav" aria-label="Menu chính"><ul>' +
       navItems +
       "</ul></nav>" +

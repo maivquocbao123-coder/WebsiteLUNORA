@@ -320,3 +320,69 @@
   .footer-grid { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; text-align: center; }
 }
+/* =====================================================
+   CẬP NHẬT: LOGO LỚN HƠN, TÊN THƯƠNG HIỆU, HEADER DÍNH
+   ===================================================== */
+
+/* Header đi theo khi cuộn trang (thanh thông báo vẫn cuộn đi) */
+#site-header { display: contents; }
+
+/* Chiều cao header và logo (máy tính) */
+.header-inner { height: 96px; }
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.header-logo img {
+  height: 76px;
+  width: auto;
+}
+
+/* Tên thương hiệu cạnh logo */
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.brand-text strong {
+  font-family: var(--font-heading);
+  font-size: 1.7rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--color-text);
+}
+.brand-text small {
+  margin-top: 4px;
+  font-size: 10px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+/* Màn hình vừa (khoảng 900 đến 1100 px): thu gọn để menu không bị chật */
+@media (min-width: 901px) and (max-width: 1100px) {
+  .header-inner { height: 80px; }
+  .header-logo { gap: 10px; }
+  .header-logo img { height: 60px; }
+  .brand-text strong { font-size: 1.2rem; letter-spacing: 0.15em; }
+  .brand-text small { display: none; }
+  .nav > ul { gap: 18px; }
+  .nav-link { font-size: 12px; letter-spacing: 0.06em; }
+  .icon-btn { width: 38px; height: 38px; }
+}
+
+/* Máy tính bảng và điện thoại (có nút ba gạch) */
+@media (max-width: 900px) {
+  .header-inner { height: 72px; }
+  .header-logo img { height: 56px; }
+  .brand-text strong { font-size: 1.3rem; letter-spacing: 0.18em; }
+  .brand-text small { display: none; }
+}
+
+/* Điện thoại nhỏ: ẩn chữ để đủ chỗ cho các biểu tượng */
+@media (max-width: 520px) {
+  .brand-text { display: none; }
+}
