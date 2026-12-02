@@ -2084,3 +2084,39 @@ html { scroll-padding-top: 120px; }
   .chat-panel { right: 12px; bottom: 70px; height: calc(100vh - 100px); }
   .to-top { right: 12px; bottom: 74px; }
 }
+/* =====================================================
+   CẬP NHẬT: SẢN PHẨM BÁN THEO CẶP, Ô NHẬP NỘI DUNG KHẮC
+   ===================================================== */
+.size-group { margin-bottom: 12px; }
+.size-group:last-of-type { margin-bottom: 0; }
+.size-group-label {
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+.pair-note,
+.engrave-hint {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+.pair-tag {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+.req { color: var(--color-sale); }
+.engrave-input {
+  width: 100%;
+  padding: 12px 14px;
+  font-family: inherit;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  color: var(--color-text);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  outline: none;
+  transition: border-color var(--transition);
+}
+.engrave-input:focus { border-color: var(--color-silver); }

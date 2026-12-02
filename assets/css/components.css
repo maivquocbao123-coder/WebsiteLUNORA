@@ -363,6 +363,7 @@
 }
 
 /* Màn hình vừa (khoảng 900 đến 1100 px): thu gọn để menu không bị chật */
+
 @media (min-width: 901px) and (max-width: 1100px) {
   .header-inner { height: 80px; }
   .header-logo { gap: 10px; }
