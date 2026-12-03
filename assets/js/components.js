@@ -2,7 +2,7 @@
   "use strict";
 
   /* =====================================================
-     THÔNG TIN CỬA HÀNG: BẠN SỬA TẠI ĐÂY
+     THÔNG TIN CỬA HÀNG: SỬA TẠI ĐÂY
      (đang là thông tin mẫu, hãy thay bằng thông tin giả lập của nhóm)
      ===================================================== */
   const SITE = {
@@ -15,9 +15,9 @@
     phone: "0375 733 811",
     email: "hello@lunora.vn",
     hours: "09:00 – 21:00 (Thứ 2 – Chủ nhật)",
-    facebook: "LUNORA Silver Jewelry",
-    instagram: "LUNORA Silver Jewelry",
-    tiktok: "LUNORA Silver Jewelry",
+    facebook: "https://www.facebook.com/lunora.silver",
+    instagram: "https://www.instagram.com/vanbaoo_9",
+    tiktok: "https://www.tiktok.com/@van_bao19",
   };
 
   const NAV = [
@@ -218,14 +218,15 @@
       '<div class="socials">' +
       '<a href="' +
       SITE.facebook +
-      '">Facebook</a>' +
+      '" target="_blank" rel="noopener noreferrer">Facebook</a>' +
       '<a href="' +
       SITE.instagram +
-      '">Instagram</a>' +
+      '" target="_blank" rel="noopener noreferrer">Instagram</a>' +
       '<a href="' +
       SITE.tiktok +
-      '">TikTok</a>' +
+      '" target="_blank" rel="noopener noreferrer">TikTok</a>' +
       "</div>" +
+
       "</div>" +
       "</div>" +
       '<div class="container footer-bottom">' +
