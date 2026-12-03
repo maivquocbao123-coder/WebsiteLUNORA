@@ -25,6 +25,7 @@
     { label: "Sản phẩm", href: "products.html", sub: true },
     { label: "Moonlight", href: "collections.html" },
     { label: "Về LUNORA", href: "about.html" },
+    { label: 'Tin tức', href: 'blog.html' },
     { label: "Liên hệ", href: "contact.html" },
   ];
 
@@ -89,7 +90,7 @@
     const page = currentPage();
 
     const navItems = NAV.map((item) => {
-      const active = item.href === page ? " active" : "";
+      const active = (item.href === page || (item.href === 'blog.html' && page === 'blog-post.html')) ? " active" : "";
       let html = "<li" + (item.sub ? ' class="has-sub"' : "") + ">";
       html +=
         '<a class="nav-link' +
@@ -190,6 +191,7 @@
       '<li><a href="about.html#size">Hướng dẫn chọn size</a></li>' +
       '<li><a href="about.html#care">Cách bảo quản bạc</a></li>' +
       '<li><a href="about.html#warranty">Chính sách bảo hành</a></li>' +
+      '<li><a href="blog.html">Tin tức và cẩm nang</a></li>' +
       '<li><a href="account.html#track">Tra cứu đơn hàng</a></li>' +
       '<li><a href="contact.html">Liên hệ</a></li>' +
       "</ul>" +

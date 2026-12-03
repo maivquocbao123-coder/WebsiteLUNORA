@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài viết | LUNORA</title>
+  <meta name="description" content="Cẩm nang và tin tức về trang sức bạc từ LUNORA.">
+  <meta name="theme-color" content="#F6F1EA">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LUNORA Silver Jewelry">
+  <meta property="og:title" content="Bài viết | LUNORA">
+  <meta property="og:description" content="Cẩm nang và tin tức về trang sức bạc từ LUNORA.">
+  <meta property="og:image" content="https://websitelunora.vercel.app/assets/images/logo/logo.png">
+  <link rel="icon" href="assets/images/logo/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="blog-post">
+  <!-- Thanh tiến độ đọc -->
+  <div class="read-progress" id="read-progress" aria-hidden="true"><span></span></div>
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="section post-wrap">
+      <div class="container">
+        <p class="breadcrumb" id="post-crumb"></p>
+        <div id="post-root"></div>
+      </div>
+    </section>
+
+    <!-- Sản phẩm được nhắc trong bài -->
+    <section class="section section--alt" id="post-products">
+      <div class="container">
+        <div class="section-title">
+          <h2>Sản phẩm trong bài viết</h2>
+          <p>Gợi ý từ LUNORA</p>
+        </div>
+        <div class="product-grid" id="post-products-grid"></div>
+      </div>
+    </section>
+
+    <!-- Bài viết liên quan -->
+    <section class="section" id="post-related-sec">
+      <div class="container">
+        <div class="section-title">
+          <h2>Bài viết liên quan</h2>
+          <p>Đọc thêm từ LUNORA</p>
+        </div>
+        <div class="post-grid" id="post-related"></div>
+        <div class="section-more">
+          <a class="btn btn--outline" href="blog.html">Xem tất cả bài viết</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/blog-data.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/blog.js"></script>
+</body>
+</html>

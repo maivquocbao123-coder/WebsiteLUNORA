@@ -387,3 +387,20 @@
 @media (max-width: 520px) {
   .brand-text { display: none; }
 }
+/* =====================================================
+   MENU 6 MỤC: THU GỌN Ở MÀN HÌNH VỪA
+   ===================================================== */
+@media (min-width: 901px) and (max-width: 1280px) {
+  .header-inner { height: 88px; }
+  .header-logo { gap: 10px; }
+  .header-logo img { height: 64px; }
+  .brand-text strong { font-size: 1.35rem; letter-spacing: 0.16em; }
+  .brand-text small { display: block; font-size: 9px; letter-spacing: 0.2em; }
+  .nav > ul { gap: 22px; }
+  .nav-link { font-size: 12px; letter-spacing: 0.08em; }
+  .icon-btn { width: 40px; height: 40px; }
+}
+/* Dưới khoảng 1000 px thì ẩn chữ cạnh logo để đủ chỗ cho menu */
+@media (min-width: 901px) and (max-width: 1000px) {
+  .brand-text { display: none; }
+}
