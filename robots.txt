@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /cart.html
+Disallow: /checkout.html
+Disallow: /account.html
+Disallow: /login.html
+Disallow: /wishlist.html
+Disallow: /404.html
+
+Sitemap: https://websitelunora.vercel.app/sitemap.xml
