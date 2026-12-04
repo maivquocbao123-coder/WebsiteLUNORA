@@ -1,232 +1,483 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Về chúng tôi | LUNORA</title>
-    <meta name="description" content="Câu chuyện thương hiệu, hướng dẫn chọn size, cách bảo quản bạc, chính sách giao hàng và bảo hành.">
-  <meta name="theme-color" content="#F6F1EA">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="LUNORA Silver Jewelry">
-  <meta property="og:title" content="Về chúng tôi | LUNORA">
-  <meta property="og:description" content="Câu chuyện thương hiệu, hướng dẫn chọn size, cách bảo quản bạc, chính sách giao hàng và bảo hành.">
-  <meta property="og:image" content="https://websitelunora.vercel.app/assets/images/logo/logo.png">
-  <link rel="icon" href="assets/images/logo/logo.png">
+  <head>
+    <!-- Google Analytics 4 - LUNORA -->
+    <script>
+      (function () {
+        if (location.hostname !== "websitelunora.vercel.app") return;
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+        var GA_ID = "G-3DKNQTY58L";
 
-  <link rel="stylesheet" href="assets/css/variables.css">
-  <link rel="stylesheet" href="assets/css/base.css">
-  <link rel="stylesheet" href="assets/css/components.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
-</head>
-<body data-page="about">
-  <div id="site-header"></div>
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () {
+          window.dataLayer.push(arguments);
+        };
 
-  <main>
-    <section class="page-hero">
-      <div class="container">
-        <p class="breadcrumb"><a href="index.html">Trang chủ</a> / Về LUNORA</p>
-        <h1>Về LUNORA</h1>
-      </div>
-    </section>
+        var RULES = {
+          id: /^[0-9]{1,3}$/,
+          slug: /^[a-z0-9-]{1,80}$/,
+          category: /^[a-z-]{1,20}$/,
+          cat: /^[a-z-]{1,20}$/,
+          utm_source: /^[a-zA-Z0-9_-]{1,50}$/,
+          utm_medium: /^[a-zA-Z0-9_-]{1,50}$/,
+          utm_campaign: /^[a-zA-Z0-9_-]{1,80}$/,
+        };
 
-    <!-- Câu chuyện thương hiệu -->
-    <section class="section">
-      <div class="container">
-        <div class="split">
-          <div class="split-text">
-            <span class="eyebrow">Câu chuyện của chúng tôi</span>
-            <h2>Dịu dàng như ánh trăng</h2>
-            <p>LUNORA bắt đầu từ một niềm tin giản dị: trang sức đẹp không cần phô trương. Cái tên gợi nhớ đến "Luna", mặt trăng, hình ảnh của sự dịu dàng, bền bỉ và luôn dõi theo ta trong những đêm yên tĩnh.</p>
-            <p>Chúng tôi chọn bạc 925, giữ đường nét tối giản và chăm chút từng chi tiết hoàn thiện, để mỗi món trang sức trở thành một phần quen thuộc của bạn, từ những ngày đi làm cho đến những dịp đặc biệt.</p>
-            <a class="btn" href="products.html">Khám phá sản phẩm</a>
-          </div>
-          <div class="split-media split-media--story" role="img" aria-label="Câu chuyện thương hiệu LUNORA"></div>
+        function cleanURL(value) {
+          try {
+            var url = new URL(value, location.href);
+
+            if (url.origin !== location.origin) {
+              return url.origin + "/";
+            }
+
+            var params = new URLSearchParams();
+
+            Object.keys(RULES).forEach(function (key) {
+              var val = url.searchParams.get(key);
+
+              if (val && RULES[key].test(val)) {
+                params.set(key, val);
+              }
+            });
+
+            var query = params.toString();
+
+            return url.origin + url.pathname + (query ? "?" + query : "");
+          } catch (error) {
+            return location.origin + location.pathname;
+          }
+        }
+
+        gtag("js", new Date());
+
+        var config = {
+          page_location: cleanURL(location.href),
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false,
+          send_page_view: true,
+        };
+
+        if (document.referrer) {
+          config.page_referrer = cleanURL(document.referrer);
+        }
+
+        gtag("config", GA_ID, config);
+
+        var script = document.createElement("script");
+        script.async = true;
+        script.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+
+        document.head.appendChild(script);
+      })();
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Về chúng tôi | LUNORA</title>
+    <meta
+      name="description"
+      content="Câu chuyện thương hiệu, hướng dẫn chọn size, cách bảo quản bạc, chính sách giao hàng và bảo hành."
+    />
+    <meta name="theme-color" content="#F6F1EA" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LUNORA Silver Jewelry" />
+    <meta property="og:title" content="Về chúng tôi | LUNORA" />
+    <meta
+      property="og:description"
+      content="Câu chuyện thương hiệu, hướng dẫn chọn size, cách bảo quản bạc, chính sách giao hàng và bảo hành."
+    />
+    <meta
+      property="og:image"
+      content="https://websitelunora.vercel.app/assets/images/logo/logo.png"
+    />
+    <link rel="icon" href="assets/images/logo/logo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/variables.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body data-page="about">
+    <div id="site-header"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="breadcrumb">
+            <a href="index.html">Trang chủ</a> / Về LUNORA
+          </p>
+          <h1>Về LUNORA</h1>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Giá trị cốt lõi -->
-    <section class="section section--alt">
-      <div class="container">
-        <div class="section-title">
-          <h2>Điều chúng tôi theo đuổi</h2>
-          <p>Ba giá trị tạo nên LUNORA</p>
-        </div>
-        <div class="values-grid">
-          <div class="value-card">
-            <span class="value-num">01</span>
-            <h3>Tinh tế</h3>
-            <p>Thiết kế tối giản, đường nét mảnh và cân đối, dễ phối cùng mọi phong cách.</p>
-          </div>
-          <div class="value-card">
-            <span class="value-num">02</span>
-            <h3>Chất lượng</h3>
-            <p>Bạc 925 đóng dấu, bề mặt được hoàn thiện kỹ, an toàn khi tiếp xúc với da.</p>
-          </div>
-          <div class="value-card">
-            <span class="value-num">03</span>
-            <h3>Tận tâm</h3>
-            <p>Tư vấn chọn size, bảo hành và đánh bóng miễn phí, đồng hành lâu dài cùng bạn.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Thông tin và chính sách -->
-    <section class="section">
-      <div class="container">
-        <div class="info-layout">
-
-          <nav class="info-nav" aria-label="Mục lục">
-            <h4>Mục lục</h4>
-            <a href="#material">Chất liệu bạc 925</a>
-            <a href="#size">Hướng dẫn chọn size</a>
-            <a href="#care">Cách bảo quản bạc</a>
-            <a href="#shipping">Giao hàng và đổi trả</a>
-            <a href="#warranty">Chính sách bảo hành</a>
-          </nav>
-
-          <div class="info-content">
-
-            <!-- Chất liệu -->
-            <section class="info-section" id="material">
-              <h2>Chất liệu bạc 925</h2>
-              <p>Bạc 925 (sterling silver) gồm 92,5% bạc nguyên chất và 7,5% hợp kim, thường là đồng. Phần hợp kim giúp bạc cứng hơn, giữ được hình dáng khi đeo hằng ngày mà vẫn giữ được màu trắng sáng đặc trưng.</p>
-              <ul class="info-list">
-                <li>Mỗi sản phẩm đều có dấu 925 để nhận biết.</li>
-                <li>Một số mẫu được phủ lớp xi mỏng giúp bạc sáng bền và chậm xỉn hơn.</li>
-                <li>Bạc có thể xỉn dần khi tiếp xúc mồ hôi, mỹ phẩm hoặc không khí ẩm. Đây là hiện tượng tự nhiên và có thể làm sáng lại dễ dàng.</li>
-              </ul>
-            </section>
-
-            <!-- Hướng dẫn chọn size -->
-            <section class="info-section" id="size">
-              <h2>Hướng dẫn chọn size</h2>
-
-              <h3>Nhẫn</h3>
-              <ol class="step-list">
-                <li>Quấn một sợi chỉ hoặc dải giấy mỏng quanh gốc ngón tay định đeo.</li>
-                <li>Đánh dấu điểm chỉ gặp nhau, trải thẳng ra và đo chiều dài bằng thước (đơn vị mm). Đó là chu vi ngón tay.</li>
-                <li>Đối chiếu với bảng dưới đây để chọn size.</li>
-              </ol>
-              <div class="table-wrap">
-                <table class="data-table">
-                  <thead>
-                    <tr><th>Size</th><th>Chu vi ngón tay (mm)</th><th>Đường kính trong (mm)</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr><td>Size 6</td><td>51,9</td><td>16,5</td></tr>
-                    <tr><td>Size 7</td><td>54,4</td><td>17,3</td></tr>
-                    <tr><td>Size 8</td><td>57,0</td><td>18,2</td></tr>
-                    <tr><td>Size 9</td><td>59,5</td><td>19,0</td></tr>
-                    <tr><td>Size 10</td><td>62,1</td><td>19,8</td></tr>
-                  </tbody>
-                </table>
-              </div>
-              <p class="note-box">Nên đo vào buổi chiều, khi ngón tay không quá lạnh. Nếu số đo nằm giữa hai size, hãy chọn size lớn hơn. Số liệu mang tính tham khảo.</p>
-
-              <h3>Vòng tay</h3>
-              <p>Đo chu vi cổ tay, cộng thêm khoảng 2 cm để vòng đeo thoải mái.</p>
-              <div class="table-wrap">
-                <table class="data-table">
-                  <thead>
-                    <tr><th>Size</th><th>Chu vi cổ tay phù hợp</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr><td>16 cm</td><td>Khoảng 13,5 – 14,5 cm</td></tr>
-                    <tr><td>17 cm</td><td>Khoảng 14,5 – 15,5 cm</td></tr>
-                    <tr><td>18 cm</td><td>Khoảng 15,5 – 16,5 cm</td></tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <h3>Dây chuyền và lắc chân</h3>
-              <div class="table-wrap">
-                <table class="data-table">
-                  <thead>
-                    <tr><th>Sản phẩm</th><th>Độ dài</th><th>Vị trí khi đeo</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr><td>Dây chuyền</td><td>40 cm</td><td>Ôm cổ, ngay trên xương quai xanh</td></tr>
-                    <tr><td>Dây chuyền</td><td>45 cm</td><td>Ngay dưới xương quai xanh</td></tr>
-                    <tr><td>Choker</td><td>35 cm</td><td>Ôm sát cổ</td></tr>
-                    <tr><td>Choker</td><td>38 cm</td><td>Ôm cổ, hơi thoáng</td></tr>
-                    <tr><td>Lắc chân</td><td>22 cm</td><td>Cổ chân khoảng 20 – 21 cm</td></tr>
-                    <tr><td>Lắc chân</td><td>24 cm</td><td>Cổ chân khoảng 22 – 23 cm</td></tr>
-                  </tbody>
-                </table>
-              </div>
-              <p class="note-box">Chưa chắc chắn về size? Hãy <a href="contact.html"><u>liên hệ LUNORA</u></a>, chúng tôi sẽ tư vấn miễn phí.</p>
-            </section>
-
-            <!-- Bảo quản -->
-            <section class="info-section" id="care">
-              <h2>Cách bảo quản bạc</h2>
-              <h3>Nên làm</h3>
-              <ul class="info-list">
-                <li>Lau nhẹ bằng khăn mềm sau mỗi lần đeo để loại bỏ mồ hôi và bụi.</li>
-                <li>Cất trong túi vải hoặc hộp kín, tránh ánh nắng và nơi ẩm ướt.</li>
-                <li>Cất riêng từng món để tránh trầy xước lẫn nhau.</li>
-                <li>Đeo thường xuyên: dầu tự nhiên trên da giúp bạc sáng đẹp hơn.</li>
-              </ul>
-              <h3>Nên tránh</h3>
-              <ul class="info-list info-list--no">
-                <li>Tiếp xúc nước hoa, xịt tóc, kem dưỡng, thuốc tẩy và hóa chất tẩy rửa.</li>
-                <li>Đeo khi tắm, bơi lội (nước biển, hồ bơi có clo) hoặc tập thể thao nặng.</li>
-                <li>Dùng chất tẩy mạnh hoặc chà xát bằng vật cứng làm xước bề mặt.</li>
-              </ul>
-              <h3>Làm sạch tại nhà</h3>
-              <p>Ngâm ngắn trong nước ấm pha chút xà phòng dịu nhẹ, chải nhẹ bằng bàn chải mềm, xả sạch rồi lau khô hoàn toàn bằng khăn mềm. Hoặc dùng khăn lau bạc đi kèm trong hộp LUNORA.</p>
-            </section>
-
-            <!-- Giao hàng -->
-            <section class="info-section" id="shipping">
-              <h2>Giao hàng và đổi trả</h2>
-              <h3>Giao hàng</h3>
-              <ul class="info-list">
-                <li>Giao hàng toàn quốc trong 2 đến 4 ngày làm việc.</li>
-                <li>Miễn phí vận chuyển cho đơn từ 500.000đ. Đơn dưới mức này tính phí 30.000đ.</li>
-                <li>Đóng gói trong hộp LUNORA, kèm túi vải và khăn lau bạc.</li>
-                <li>Bạn có thể theo dõi hành trình tại mục <a href="account.html#track"><u>Tra cứu vận đơn</u></a>.</li>
-              </ul>
-              <h3>Đổi trả trong 7 ngày</h3>
-              <ul class="info-list">
-                <li>Đổi size miễn phí một lần nếu sản phẩm chưa qua sử dụng và còn nguyên hộp.</li>
-                <li>Đổi hoặc hoàn tiền nếu sản phẩm lỗi do nhà sản xuất hoặc giao sai mẫu.</li>
-                <li>Sản phẩm khắc tên theo yêu cầu chỉ được đổi khi lỗi kỹ thuật.</li>
-              </ul>
-            </section>
-
-            <!-- Bảo hành -->
-            <section class="info-section" id="warranty">
-              <h2>Chính sách bảo hành</h2>
-              <h3>Quyền lợi</h3>
-              <ul class="info-list">
-                <li>Đánh bóng và làm sạch miễn phí trọn đời.</li>
-                <li>Bảo hành lỗi kỹ thuật trong 6 tháng, như bung mối hàn, hỏng móc cài, lỏng đá do lỗi sản xuất.</li>
-              </ul>
-              <h3>Không thuộc phạm vi bảo hành</h3>
-              <ul class="info-list info-list--no">
-                <li>Biến dạng, gãy, trầy xước do va đập hoặc sử dụng không đúng cách.</li>
-                <li>Bạc xỉn do tiếp xúc hóa chất hoặc môi trường (làm sạch được miễn phí).</li>
-                <li>Sản phẩm đã bị sửa chữa ở nơi khác.</li>
-              </ul>
-              <h3>Cách yêu cầu bảo hành</h3>
-              <p>Liên hệ qua hotline hoặc email ở trang <a href="contact.html"><u>Liên hệ</u></a>, cung cấp mã đơn hàng và hình ảnh sản phẩm. LUNORA sẽ hướng dẫn bạn gửi lại hoặc mang đến cửa hàng.</p>
-            </section>
-
+      <!-- Câu chuyện thương hiệu -->
+      <section class="section">
+        <div class="container">
+          <div class="split">
+            <div class="split-text">
+              <span class="eyebrow">Câu chuyện của chúng tôi</span>
+              <h2>Dịu dàng như ánh trăng</h2>
+              <p>
+                LUNORA bắt đầu từ một niềm tin giản dị: trang sức đẹp không cần
+                phô trương. Cái tên gợi nhớ đến "Luna", mặt trăng, hình ảnh của
+                sự dịu dàng, bền bỉ và luôn dõi theo ta trong những đêm yên
+                tĩnh.
+              </p>
+              <p>
+                Chúng tôi chọn bạc 925, giữ đường nét tối giản và chăm chút từng
+                chi tiết hoàn thiện, để mỗi món trang sức trở thành một phần
+                quen thuộc của bạn, từ những ngày đi làm cho đến những dịp đặc
+                biệt.
+              </p>
+              <a class="btn" href="products.html">Khám phá sản phẩm</a>
+            </div>
+            <div
+              class="split-media split-media--story"
+              role="img"
+              aria-label="Câu chuyện thương hiệu LUNORA"
+            ></div>
           </div>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <div id="site-footer"></div>
+      <!-- Giá trị cốt lõi -->
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section-title">
+            <h2>Điều chúng tôi theo đuổi</h2>
+            <p>Ba giá trị tạo nên LUNORA</p>
+          </div>
+          <div class="values-grid">
+            <div class="value-card">
+              <span class="value-num">01</span>
+              <h3>Tinh tế</h3>
+              <p>
+                Thiết kế tối giản, đường nét mảnh và cân đối, dễ phối cùng mọi
+                phong cách.
+              </p>
+            </div>
+            <div class="value-card">
+              <span class="value-num">02</span>
+              <h3>Chất lượng</h3>
+              <p>
+                Bạc 925 đóng dấu, bề mặt được hoàn thiện kỹ, an toàn khi tiếp
+                xúc với da.
+              </p>
+            </div>
+            <div class="value-card">
+              <span class="value-num">03</span>
+              <h3>Tận tâm</h3>
+              <p>
+                Tư vấn chọn size, bảo hành và đánh bóng miễn phí, đồng hành lâu
+                dài cùng bạn.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-  <script src="assets/js/components.js"></script>
-</body>
+      <!-- Thông tin và chính sách -->
+      <section class="section">
+        <div class="container">
+          <div class="info-layout">
+            <nav class="info-nav" aria-label="Mục lục">
+              <h4>Mục lục</h4>
+              <a href="#material">Chất liệu bạc 925</a>
+              <a href="#size">Hướng dẫn chọn size</a>
+              <a href="#care">Cách bảo quản bạc</a>
+              <a href="#shipping">Giao hàng và đổi trả</a>
+              <a href="#warranty">Chính sách bảo hành</a>
+            </nav>
+
+            <div class="info-content">
+              <!-- Chất liệu -->
+              <section class="info-section" id="material">
+                <h2>Chất liệu bạc 925</h2>
+                <p>
+                  Bạc 925 (sterling silver) gồm 92,5% bạc nguyên chất và 7,5%
+                  hợp kim, thường là đồng. Phần hợp kim giúp bạc cứng hơn, giữ
+                  được hình dáng khi đeo hằng ngày mà vẫn giữ được màu trắng
+                  sáng đặc trưng.
+                </p>
+                <ul class="info-list">
+                  <li>Mỗi sản phẩm đều có dấu 925 để nhận biết.</li>
+                  <li>
+                    Một số mẫu được phủ lớp xi mỏng giúp bạc sáng bền và chậm
+                    xỉn hơn.
+                  </li>
+                  <li>
+                    Bạc có thể xỉn dần khi tiếp xúc mồ hôi, mỹ phẩm hoặc không
+                    khí ẩm. Đây là hiện tượng tự nhiên và có thể làm sáng lại dễ
+                    dàng.
+                  </li>
+                </ul>
+              </section>
+
+              <!-- Hướng dẫn chọn size -->
+              <section class="info-section" id="size">
+                <h2>Hướng dẫn chọn size</h2>
+
+                <h3>Nhẫn</h3>
+                <ol class="step-list">
+                  <li>
+                    Quấn một sợi chỉ hoặc dải giấy mỏng quanh gốc ngón tay định
+                    đeo.
+                  </li>
+                  <li>
+                    Đánh dấu điểm chỉ gặp nhau, trải thẳng ra và đo chiều dài
+                    bằng thước (đơn vị mm). Đó là chu vi ngón tay.
+                  </li>
+                  <li>Đối chiếu với bảng dưới đây để chọn size.</li>
+                </ol>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>Size</th>
+                        <th>Chu vi ngón tay (mm)</th>
+                        <th>Đường kính trong (mm)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Size 6</td>
+                        <td>51,9</td>
+                        <td>16,5</td>
+                      </tr>
+                      <tr>
+                        <td>Size 7</td>
+                        <td>54,4</td>
+                        <td>17,3</td>
+                      </tr>
+                      <tr>
+                        <td>Size 8</td>
+                        <td>57,0</td>
+                        <td>18,2</td>
+                      </tr>
+                      <tr>
+                        <td>Size 9</td>
+                        <td>59,5</td>
+                        <td>19,0</td>
+                      </tr>
+                      <tr>
+                        <td>Size 10</td>
+                        <td>62,1</td>
+                        <td>19,8</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="note-box">
+                  Nên đo vào buổi chiều, khi ngón tay không quá lạnh. Nếu số đo
+                  nằm giữa hai size, hãy chọn size lớn hơn. Số liệu mang tính
+                  tham khảo.
+                </p>
+
+                <h3>Vòng tay</h3>
+                <p>
+                  Đo chu vi cổ tay, cộng thêm khoảng 2 cm để vòng đeo thoải mái.
+                </p>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>Size</th>
+                        <th>Chu vi cổ tay phù hợp</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>16 cm</td>
+                        <td>Khoảng 13,5 – 14,5 cm</td>
+                      </tr>
+                      <tr>
+                        <td>17 cm</td>
+                        <td>Khoảng 14,5 – 15,5 cm</td>
+                      </tr>
+                      <tr>
+                        <td>18 cm</td>
+                        <td>Khoảng 15,5 – 16,5 cm</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <h3>Dây chuyền và lắc chân</h3>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>Sản phẩm</th>
+                        <th>Độ dài</th>
+                        <th>Vị trí khi đeo</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Dây chuyền</td>
+                        <td>40 cm</td>
+                        <td>Ôm cổ, ngay trên xương quai xanh</td>
+                      </tr>
+                      <tr>
+                        <td>Dây chuyền</td>
+                        <td>45 cm</td>
+                        <td>Ngay dưới xương quai xanh</td>
+                      </tr>
+                      <tr>
+                        <td>Choker</td>
+                        <td>35 cm</td>
+                        <td>Ôm sát cổ</td>
+                      </tr>
+                      <tr>
+                        <td>Choker</td>
+                        <td>38 cm</td>
+                        <td>Ôm cổ, hơi thoáng</td>
+                      </tr>
+                      <tr>
+                        <td>Lắc chân</td>
+                        <td>22 cm</td>
+                        <td>Cổ chân khoảng 20 – 21 cm</td>
+                      </tr>
+                      <tr>
+                        <td>Lắc chân</td>
+                        <td>24 cm</td>
+                        <td>Cổ chân khoảng 22 – 23 cm</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="note-box">
+                  Chưa chắc chắn về size? Hãy
+                  <a href="contact.html"><u>liên hệ LUNORA</u></a
+                  >, chúng tôi sẽ tư vấn miễn phí.
+                </p>
+              </section>
+
+              <!-- Bảo quản -->
+              <section class="info-section" id="care">
+                <h2>Cách bảo quản bạc</h2>
+                <h3>Nên làm</h3>
+                <ul class="info-list">
+                  <li>
+                    Lau nhẹ bằng khăn mềm sau mỗi lần đeo để loại bỏ mồ hôi và
+                    bụi.
+                  </li>
+                  <li>
+                    Cất trong túi vải hoặc hộp kín, tránh ánh nắng và nơi ẩm
+                    ướt.
+                  </li>
+                  <li>Cất riêng từng món để tránh trầy xước lẫn nhau.</li>
+                  <li>
+                    Đeo thường xuyên: dầu tự nhiên trên da giúp bạc sáng đẹp
+                    hơn.
+                  </li>
+                </ul>
+                <h3>Nên tránh</h3>
+                <ul class="info-list info-list--no">
+                  <li>
+                    Tiếp xúc nước hoa, xịt tóc, kem dưỡng, thuốc tẩy và hóa chất
+                    tẩy rửa.
+                  </li>
+                  <li>
+                    Đeo khi tắm, bơi lội (nước biển, hồ bơi có clo) hoặc tập thể
+                    thao nặng.
+                  </li>
+                  <li>
+                    Dùng chất tẩy mạnh hoặc chà xát bằng vật cứng làm xước bề
+                    mặt.
+                  </li>
+                </ul>
+                <h3>Làm sạch tại nhà</h3>
+                <p>
+                  Ngâm ngắn trong nước ấm pha chút xà phòng dịu nhẹ, chải nhẹ
+                  bằng bàn chải mềm, xả sạch rồi lau khô hoàn toàn bằng khăn
+                  mềm. Hoặc dùng khăn lau bạc đi kèm trong hộp LUNORA.
+                </p>
+              </section>
+
+              <!-- Giao hàng -->
+              <section class="info-section" id="shipping">
+                <h2>Giao hàng và đổi trả</h2>
+                <h3>Giao hàng</h3>
+                <ul class="info-list">
+                  <li>Giao hàng toàn quốc trong 2 đến 4 ngày làm việc.</li>
+                  <li>
+                    Miễn phí vận chuyển cho đơn từ 500.000đ. Đơn dưới mức này
+                    tính phí 30.000đ.
+                  </li>
+                  <li>
+                    Đóng gói trong hộp LUNORA, kèm túi vải và khăn lau bạc.
+                  </li>
+                  <li>
+                    Bạn có thể theo dõi hành trình tại mục
+                    <a href="account.html#track"><u>Tra cứu vận đơn</u></a
+                    >.
+                  </li>
+                </ul>
+                <h3>Đổi trả trong 7 ngày</h3>
+                <ul class="info-list">
+                  <li>
+                    Đổi size miễn phí một lần nếu sản phẩm chưa qua sử dụng và
+                    còn nguyên hộp.
+                  </li>
+                  <li>
+                    Đổi hoặc hoàn tiền nếu sản phẩm lỗi do nhà sản xuất hoặc
+                    giao sai mẫu.
+                  </li>
+                  <li>
+                    Sản phẩm khắc tên theo yêu cầu chỉ được đổi khi lỗi kỹ
+                    thuật.
+                  </li>
+                </ul>
+              </section>
+
+              <!-- Bảo hành -->
+              <section class="info-section" id="warranty">
+                <h2>Chính sách bảo hành</h2>
+                <h3>Quyền lợi</h3>
+                <ul class="info-list">
+                  <li>Đánh bóng và làm sạch miễn phí trọn đời.</li>
+                  <li>
+                    Bảo hành lỗi kỹ thuật trong 6 tháng, như bung mối hàn, hỏng
+                    móc cài, lỏng đá do lỗi sản xuất.
+                  </li>
+                </ul>
+                <h3>Không thuộc phạm vi bảo hành</h3>
+                <ul class="info-list info-list--no">
+                  <li>
+                    Biến dạng, gãy, trầy xước do va đập hoặc sử dụng không đúng
+                    cách.
+                  </li>
+                  <li>
+                    Bạc xỉn do tiếp xúc hóa chất hoặc môi trường (làm sạch được
+                    miễn phí).
+                  </li>
+                  <li>Sản phẩm đã bị sửa chữa ở nơi khác.</li>
+                </ul>
+                <h3>Cách yêu cầu bảo hành</h3>
+                <p>
+                  Liên hệ qua hotline hoặc email ở trang
+                  <a href="contact.html"><u>Liên hệ</u></a
+                  >, cung cấp mã đơn hàng và hình ảnh sản phẩm. LUNORA sẽ hướng
+                  dẫn bạn gửi lại hoặc mang đến cửa hàng.
+                </p>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="assets/js/components.js"></script>
+  </body>
 </html>

@@ -1,73 +1,158 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bài viết | LUNORA</title>
-  <meta name="description" content="Cẩm nang và tin tức về trang sức bạc từ LUNORA.">
-  <meta name="theme-color" content="#F6F1EA">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="LUNORA Silver Jewelry">
-  <meta property="og:title" content="Bài viết | LUNORA">
-  <meta property="og:description" content="Cẩm nang và tin tức về trang sức bạc từ LUNORA.">
-  <meta property="og:image" content="https://websitelunora.vercel.app/assets/images/logo/logo.png">
-  <link rel="icon" href="assets/images/logo/logo.png">
+  <head>
+    <!-- Google Analytics 4 - LUNORA -->
+    <script>
+      (function () {
+        if (location.hostname !== "websitelunora.vercel.app") return;
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+        var GA_ID = "G-3DKNQTY58L";
 
-  <link rel="stylesheet" href="assets/css/variables.css">
-  <link rel="stylesheet" href="assets/css/base.css">
-  <link rel="stylesheet" href="assets/css/components.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
-</head>
-<body data-page="blog-post">
-  <!-- Thanh tiến độ đọc -->
-  <div class="read-progress" id="read-progress" aria-hidden="true"><span></span></div>
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () {
+          window.dataLayer.push(arguments);
+        };
 
-  <div id="site-header"></div>
+        var RULES = {
+          id: /^[0-9]{1,3}$/,
+          slug: /^[a-z0-9-]{1,80}$/,
+          category: /^[a-z-]{1,20}$/,
+          cat: /^[a-z-]{1,20}$/,
+          utm_source: /^[a-zA-Z0-9_-]{1,50}$/,
+          utm_medium: /^[a-zA-Z0-9_-]{1,50}$/,
+          utm_campaign: /^[a-zA-Z0-9_-]{1,80}$/,
+        };
 
-  <main>
-    <section class="section post-wrap">
-      <div class="container">
-        <p class="breadcrumb" id="post-crumb"></p>
-        <div id="post-root"></div>
-      </div>
-    </section>
+        function cleanURL(value) {
+          try {
+            var url = new URL(value, location.href);
 
-    <!-- Sản phẩm được nhắc trong bài -->
-    <section class="section section--alt" id="post-products">
-      <div class="container">
-        <div class="section-title">
-          <h2>Sản phẩm trong bài viết</h2>
-          <p>Gợi ý từ LUNORA</p>
+            if (url.origin !== location.origin) {
+              return url.origin + "/";
+            }
+
+            var params = new URLSearchParams();
+
+            Object.keys(RULES).forEach(function (key) {
+              var val = url.searchParams.get(key);
+
+              if (val && RULES[key].test(val)) {
+                params.set(key, val);
+              }
+            });
+
+            var query = params.toString();
+
+            return url.origin + url.pathname + (query ? "?" + query : "");
+          } catch (error) {
+            return location.origin + location.pathname;
+          }
+        }
+
+        gtag("js", new Date());
+
+        var config = {
+          page_location: cleanURL(location.href),
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false,
+          send_page_view: true,
+        };
+
+        if (document.referrer) {
+          config.page_referrer = cleanURL(document.referrer);
+        }
+
+        gtag("config", GA_ID, config);
+
+        var script = document.createElement("script");
+        script.async = true;
+        script.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+
+        document.head.appendChild(script);
+      })();
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài viết | LUNORA</title>
+    <meta
+      name="description"
+      content="Cẩm nang và tin tức về trang sức bạc từ LUNORA."
+    />
+    <meta name="theme-color" content="#F6F1EA" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="LUNORA Silver Jewelry" />
+    <meta property="og:title" content="Bài viết | LUNORA" />
+    <meta
+      property="og:description"
+      content="Cẩm nang và tin tức về trang sức bạc từ LUNORA."
+    />
+    <meta
+      property="og:image"
+      content="https://websitelunora.vercel.app/assets/images/logo/logo.png"
+    />
+    <link rel="icon" href="assets/images/logo/logo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/variables.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body data-page="blog-post">
+    <!-- Thanh tiến độ đọc -->
+    <div class="read-progress" id="read-progress" aria-hidden="true">
+      <span></span>
+    </div>
+
+    <div id="site-header"></div>
+
+    <main>
+      <section class="section post-wrap">
+        <div class="container">
+          <p class="breadcrumb" id="post-crumb"></p>
+          <div id="post-root"></div>
         </div>
-        <div class="product-grid" id="post-products-grid"></div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Bài viết liên quan -->
-    <section class="section" id="post-related-sec">
-      <div class="container">
-        <div class="section-title">
-          <h2>Bài viết liên quan</h2>
-          <p>Đọc thêm từ LUNORA</p>
+      <!-- Sản phẩm được nhắc trong bài -->
+      <section class="section section--alt" id="post-products">
+        <div class="container">
+          <div class="section-title">
+            <h2>Sản phẩm trong bài viết</h2>
+            <p>Gợi ý từ LUNORA</p>
+          </div>
+          <div class="product-grid" id="post-products-grid"></div>
         </div>
-        <div class="post-grid" id="post-related"></div>
-        <div class="section-more">
-          <a class="btn btn--outline" href="blog.html">Xem tất cả bài viết</a>
+      </section>
+
+      <!-- Bài viết liên quan -->
+      <section class="section" id="post-related-sec">
+        <div class="container">
+          <div class="section-title">
+            <h2>Bài viết liên quan</h2>
+            <p>Đọc thêm từ LUNORA</p>
+          </div>
+          <div class="post-grid" id="post-related"></div>
+          <div class="section-more">
+            <a class="btn btn--outline" href="blog.html">Xem tất cả bài viết</a>
+          </div>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
+    </main>
 
-  <div id="site-footer"></div>
+    <div id="site-footer"></div>
 
-  <script src="assets/js/products-data.js"></script>
-  <script src="assets/js/blog-data.js"></script>
-  <script src="assets/js/components.js"></script>
-  <script src="assets/js/core.js"></script>
-  <script src="assets/js/blog.js"></script>
-</body>
+    <script src="assets/js/products-data.js"></script>
+    <script src="assets/js/blog-data.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/core.js"></script>
+    <script src="assets/js/blog.js"></script>
+  </body>
 </html>

@@ -1,54 +1,137 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chi tiết sản phẩm | LUNORA</title>
-    <meta name="description" content="Xem chi tiết, chọn size và thêm trang sức bạc 925 yêu thích vào giỏ hàng.">
-  <meta name="theme-color" content="#F6F1EA">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="LUNORA Silver Jewelry">
-  <meta property="og:title" content="Chi tiết sản phẩm | LUNORA">
-  <meta property="og:description" content="Xem chi tiết, chọn size và thêm trang sức bạc 925 yêu thích vào giỏ hàng.">
-  <meta property="og:image" content="https://websitelunora.vercel.app/assets/images/logo/logo.png">
-  <link rel="icon" href="assets/images/logo/logo.png">
+  <head>
+    <!-- Google Analytics 4 - LUNORA -->
+    <script>
+      (function () {
+        if (location.hostname !== "websitelunora.vercel.app") return;
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+        var GA_ID = "G-3DKNQTY58L";
 
-  <link rel="stylesheet" href="assets/css/variables.css">
-  <link rel="stylesheet" href="assets/css/base.css">
-  <link rel="stylesheet" href="assets/css/components.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
-</head>
-<body data-page="product-detail">
-  <div id="site-header"></div>
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () {
+          window.dataLayer.push(arguments);
+        };
 
-  <main>
-    <section class="section detail-wrap">
-      <div class="container">
-        <p class="breadcrumb" id="detail-crumb"></p>
-        <div id="detail-root"></div>
-      </div>
-    </section>
+        var RULES = {
+          id: /^[0-9]{1,3}$/,
+          slug: /^[a-z0-9-]{1,80}$/,
+          category: /^[a-z-]{1,20}$/,
+          cat: /^[a-z-]{1,20}$/,
+          utm_source: /^[a-zA-Z0-9_-]{1,50}$/,
+          utm_medium: /^[a-zA-Z0-9_-]{1,50}$/,
+          utm_campaign: /^[a-zA-Z0-9_-]{1,80}$/,
+        };
 
-    <section class="section section--alt">
-      <div class="container">
-        <div class="section-title">
-          <h2>Có thể bạn cũng thích</h2>
-          <p>Gợi ý từ LUNORA</p>
+        function cleanURL(value) {
+          try {
+            var url = new URL(value, location.href);
+
+            if (url.origin !== location.origin) {
+              return url.origin + "/";
+            }
+
+            var params = new URLSearchParams();
+
+            Object.keys(RULES).forEach(function (key) {
+              var val = url.searchParams.get(key);
+
+              if (val && RULES[key].test(val)) {
+                params.set(key, val);
+              }
+            });
+
+            var query = params.toString();
+
+            return url.origin + url.pathname + (query ? "?" + query : "");
+          } catch (error) {
+            return location.origin + location.pathname;
+          }
+        }
+
+        gtag("js", new Date());
+
+        var config = {
+          page_location: cleanURL(location.href),
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false,
+          send_page_view: true,
+        };
+
+        if (document.referrer) {
+          config.page_referrer = cleanURL(document.referrer);
+        }
+
+        gtag("config", GA_ID, config);
+
+        var script = document.createElement("script");
+        script.async = true;
+        script.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+
+        document.head.appendChild(script);
+      })();
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chi tiết sản phẩm | LUNORA</title>
+    <meta
+      name="description"
+      content="Xem chi tiết, chọn size và thêm trang sức bạc 925 yêu thích vào giỏ hàng."
+    />
+    <meta name="theme-color" content="#F6F1EA" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LUNORA Silver Jewelry" />
+    <meta property="og:title" content="Chi tiết sản phẩm | LUNORA" />
+    <meta
+      property="og:description"
+      content="Xem chi tiết, chọn size và thêm trang sức bạc 925 yêu thích vào giỏ hàng."
+    />
+    <meta
+      property="og:image"
+      content="https://websitelunora.vercel.app/assets/images/logo/logo.png"
+    />
+    <link rel="icon" href="assets/images/logo/logo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/variables.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body data-page="product-detail">
+    <div id="site-header"></div>
+
+    <main>
+      <section class="section detail-wrap">
+        <div class="container">
+          <p class="breadcrumb" id="detail-crumb"></p>
+          <div id="detail-root"></div>
         </div>
-        <div class="product-grid" id="related-grid"></div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <div id="site-footer"></div>
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section-title">
+            <h2>Có thể bạn cũng thích</h2>
+            <p>Gợi ý từ LUNORA</p>
+          </div>
+          <div class="product-grid" id="related-grid"></div>
+        </div>
+      </section>
+    </main>
 
-  <script src="assets/js/products-data.js"></script>
-  <script src="assets/js/components.js"></script>
-  <script src="assets/js/core.js"></script>
-  <script src="assets/js/detail.js"></script>
-</body>
+    <div id="site-footer"></div>
+
+    <script src="assets/js/products-data.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/core.js"></script>
+    <script src="assets/js/detail.js"></script>
+  </body>
 </html>

@@ -1,23 +1,100 @@
 <!doctype html>
 <html lang="vi">
   <head>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TDMWHZ72"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+    <!-- Google Analytics 4 - LUNORA -->
+    <script>
+      (function () {
+        if (location.hostname !== "websitelunora.vercel.app") return;
+
+        var GA_ID = "G-3DKNQTY58L";
+
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () {
+          window.dataLayer.push(arguments);
+        };
+
+        var RULES = {
+          id: /^[0-9]{1,3}$/,
+          slug: /^[a-z0-9-]{1,80}$/,
+          category: /^[a-z-]{1,20}$/,
+          cat: /^[a-z-]{1,20}$/,
+          utm_source: /^[a-zA-Z0-9_-]{1,50}$/,
+          utm_medium: /^[a-zA-Z0-9_-]{1,50}$/,
+          utm_campaign: /^[a-zA-Z0-9_-]{1,80}$/,
+        };
+
+        function cleanURL(value) {
+          try {
+            var url = new URL(value, location.href);
+
+            if (url.origin !== location.origin) {
+              return url.origin + "/";
+            }
+
+            var params = new URLSearchParams();
+
+            Object.keys(RULES).forEach(function (key) {
+              var val = url.searchParams.get(key);
+
+              if (val && RULES[key].test(val)) {
+                params.set(key, val);
+              }
+            });
+
+            var query = params.toString();
+
+            return url.origin + url.pathname + (query ? "?" + query : "");
+          } catch (error) {
+            return location.origin + location.pathname;
+          }
+        }
+
+        gtag("js", new Date());
+
+        var config = {
+          page_location: cleanURL(location.href),
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false,
+          send_page_view: true,
+        };
+
+        if (document.referrer) {
+          config.page_referrer = cleanURL(document.referrer);
+        }
+
+        gtag("config", GA_ID, config);
+
+        var script = document.createElement("script");
+        script.async = true;
+        script.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+
+        document.head.appendChild(script);
+      })();
+    </script>
+
     <meta charset="UTF-8" />
-    <meta name="google-site-verification" content="dlwqOa_006p_622693oK1HWpZg8UbypM5eE8oTAu3E4" />
+    <meta
+      name="google-site-verification"
+      content="dlwqOa_006p_622693oK1HWpZg8UbypM5eE8oTAu3E4"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>LUNORA - Silver Jewelry | Trang sức bạc tinh tế</title>
-      <meta name="description" content="Trang sức bạc 925 thiết kế tối giản, lấy cảm hứng từ ánh trăng. Khám phá bộ sưu tập Moonlight.">
-  <meta name="theme-color" content="#F6F1EA">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="LUNORA Silver Jewelry">
-  <meta property="og:title" content="LUNORA - Silver Jewelry">
-  <meta property="og:description" content="Trang sức bạc 925 thiết kế tối giản, lấy cảm hứng từ ánh trăng. Khám phá bộ sưu tập Moonlight.">
-  <meta property="og:image" content="https://websitelunora.vercel.app/assets/images/logo/logo.png">
+    <meta
+      name="description"
+      content="Trang sức bạc 925 thiết kế tối giản, lấy cảm hứng từ ánh trăng. Khám phá bộ sưu tập Moonlight."
+    />
+    <meta name="theme-color" content="#F6F1EA" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LUNORA Silver Jewelry" />
+    <meta property="og:title" content="LUNORA - Silver Jewelry" />
+    <meta
+      property="og:description"
+      content="Trang sức bạc 925 thiết kế tối giản, lấy cảm hứng từ ánh trăng. Khám phá bộ sưu tập Moonlight."
+    />
+    <meta
+      property="og:image"
+      content="https://websitelunora.vercel.app/assets/images/logo/logo.png"
+    />
     <link rel="icon" href="assets/images/logo/logo.png" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -175,28 +252,50 @@
           <div class="product-grid moon-grid" id="moonlight-grid"></div>
         </div>
       </section>
-    <!-- 5b. ƯU ĐÃI TUẦN (đồng hồ đếm ngược) -->
-    <section class="promo" data-countdown>
-      <div class="container">
-        <span class="eyebrow">Ưu đãi tuần Moonlight</span>
-        <h2>Giảm 50.000đ cho đơn từ 300.000đ</h2>
-        <p>Nhập mã khi thanh toán. Ưu đãi kết thúc lúc 23:59 Chủ nhật (<span data-cd-end></span>).</p>
+      <!-- 5b. ƯU ĐÃI TUẦN (đồng hồ đếm ngược) -->
+      <section class="promo" data-countdown>
+        <div class="container">
+          <span class="eyebrow">Ưu đãi tuần Moonlight</span>
+          <h2>Giảm 50.000đ cho đơn từ 300.000đ</h2>
+          <p>
+            Nhập mã khi thanh toán. Ưu đãi kết thúc lúc 23:59 Chủ nhật (<span
+              data-cd-end
+            ></span
+            >).
+          </p>
 
-        <div class="countdown" role="timer" aria-label="Thời gian còn lại của ưu đãi">
-          <div class="cd-box"><strong data-cd="d">00</strong><span>Ngày</span></div>
-          <div class="cd-box"><strong data-cd="h">00</strong><span>Giờ</span></div>
-          <div class="cd-box"><strong data-cd="m">00</strong><span>Phút</span></div>
-          <div class="cd-box"><strong data-cd="s">00</strong><span>Giây</span></div>
-        </div>
+          <div
+            class="countdown"
+            role="timer"
+            aria-label="Thời gian còn lại của ưu đãi"
+          >
+            <div class="cd-box">
+              <strong data-cd="d">00</strong><span>Ngày</span>
+            </div>
+            <div class="cd-box">
+              <strong data-cd="h">00</strong><span>Giờ</span>
+            </div>
+            <div class="cd-box">
+              <strong data-cd="m">00</strong><span>Phút</span>
+            </div>
+            <div class="cd-box">
+              <strong data-cd="s">00</strong><span>Giây</span>
+            </div>
+          </div>
 
-        <div class="promo-actions">
-          <button type="button" class="promo-code" data-copy="MOON50" aria-label="Sao chép mã MOON50">
-            <span>MOON50</span><small>Bấm để sao chép</small>
-          </button>
-          <a class="btn btn--light" href="products.html">Mua ngay</a>
+          <div class="promo-actions">
+            <button
+              type="button"
+              class="promo-code"
+              data-copy="MOON50"
+              aria-label="Sao chép mã MOON50"
+            >
+              <span>MOON50</span><small>Bấm để sao chép</small>
+            </button>
+            <a class="btn btn--light" href="products.html">Mua ngay</a>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
       <!-- 6. CÂU CHUYỆN THƯƠNG HIỆU -->
       <section class="section section--alt">
