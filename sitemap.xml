@@ -1,27 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <!-- Trang chính -->
+  <!-- ==================================================
+       LUNORA - XML SITEMAP
+       6 trang chinh + 24 bai viet + 60 san pham
+       Tong cong: 90 URL
+       ================================================== -->
+
+  <!-- Trang chính (6) -->
   <url><loc>https://websitelunora.vercel.app/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://websitelunora.vercel.app/products.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://websitelunora.vercel.app/collections.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://websitelunora.vercel.app/about.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://websitelunora.vercel.app/blog.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://websitelunora.vercel.app/blog.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://websitelunora.vercel.app/contact.html</loc><lastmod>2026-12-04</lastmod></url>
 
-  <!-- Bài viết (10) -->
-  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=moonlight-bo-suu-tap-anh-trang</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=goi-y-qua-tang-trang-suc-bac</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=cach-phoi-trang-suc-bac-toi-gian</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=7-thoi-quen-giu-bac-luon-sang</loc><lastmod>2026-11-08</lastmod></url>
-  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=bac-925-la-gi</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=cach-do-size-nhan-tai-nha</loc><lastmod>2026-10-22</lastmod></url>
-  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=chon-size-vong-tay-day-chuyen-lac-chan</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=3-cach-lam-sang-trang-suc-bac-bi-xin</loc><lastmod>2026-10-06</lastmod></url>
-  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=chon-bong-tai-day-chuyen-hop-khuon-mat</loc><lastmod>2026-09-27</lastmod></url>
-  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=y-nghia-bieu-tuong-tren-trang-suc</loc><lastmod>2026-09-18</lastmod></url>
+  <!-- 6 bài viết SEO chính -->
+
+  <!-- 01 - Linh -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=uu-diem-khuyen-tai-bac</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 02 - Bảo -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=cach-chon-khuyen-tai-bac-theo-khuon-mat</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 03 - Thu: Bài SEO chính -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=khuyen-tai-bac</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 04 - Hưng -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=cach-bao-quan-khuyen-tai-bac</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 05 - Vỹ -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=khuyen-tai-bac-thoi-trang</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 06 - Tín -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=mua-khuyen-tai-bac-o-dau</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 18 bài viết SEO bổ trợ -->
+
+  <!-- 07 - Linh -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=bac-925-la-gi</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 08 - Linh -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=phan-biet-bac-that-bac-gia</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 09 - Linh -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=so-sanh-bac-925-va-bac-ta</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 10 - Bảo -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=cach-do-size-nhan</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 11 - Bảo -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=cach-chon-day-chuyen-bac</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 12 - Bảo -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=cach-chon-size-vong-tay</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 13 - Thu -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=nhan-bac-nu-dep</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 14 - Thu -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=day-chuyen-bac-nu</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 15 - Thu -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=vong-tay-bac-nu</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 16 - Hưng -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=cach-lam-sang-bac</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 17 - Hưng -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=vi-sao-bac-bi-den</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 18 - Hưng -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=bao-quan-trang-suc-bac</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 19 - Vỹ -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=phoi-trang-suc-bac-cong-so</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 20 - Vỹ -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=trang-suc-bac-toi-gian</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 21 - Vỹ -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=bo-suu-tap-moonlight</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 22 - Tín -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=trang-suc-bac-qua-sinh-nhat</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 23 - Tín -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=mua-trang-suc-bac-online</loc><lastmod>2026-12-07</lastmod></url>
+
+  <!-- 24 - Tín -->
+  <url><loc>https://websitelunora.vercel.app/blog-post.html?slug=set-trang-suc-bac-qua-tang</loc><lastmod>2026-12-07</lastmod></url>
 
   <!-- Sản phẩm (60) -->
+
   <url><loc>https://websitelunora.vercel.app/product-detail.html?id=1</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://websitelunora.vercel.app/product-detail.html?id=2</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://websitelunora.vercel.app/product-detail.html?id=3</loc><lastmod>2026-12-04</lastmod></url>

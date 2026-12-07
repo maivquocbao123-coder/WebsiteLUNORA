@@ -29,10 +29,37 @@
   }
 
   // **đậm** và [chữ](liên-kết-nội-bộ). Liên kết chỉ nhận ký tự an toàn (không nhận http: hay javascript:)
-  function fmt(s) {
+      function fmt(s) {
     return esc(s)
+
+      // Bold - In dam
       .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
-      .replace(/\[([^\]]+)\]\(([a-z0-9._#?=\/-]+)\)/gi, '<a href="$2">$1</a>');
+
+      // Underline - Gach chan
+      .replace(/__([^_]+)__/g, "<u>$1</u>")
+
+      // Italic - In nghieng
+      .replace(/\*([^*]+)\*/g, "<em>$1</em>")
+
+      // Internal Link va External Link
+      .replace(
+        /\[([^\]]+)\]\((https:\/\/[a-z0-9._\/%?=&;#-]+|[a-z0-9._#?=\/-]+)\)/gi,
+        function (match, text, url) {
+
+          if (/^https:\/\//i.test(url)) {
+            return '<a href="' + url +
+              '" target="_blank" rel="noopener noreferrer">' +
+              text + '</a>';
+          }
+
+          if (url.indexOf("//") === 0) {
+            return match;
+          }
+
+          return '<a href="' + url + '">' +
+            text + '</a>';
+        }
+      );
   }
 
   function allPosts() {
@@ -63,9 +90,16 @@
   function postUrl(p) { return "blog-post.html?slug=" + encodeURIComponent(p.slug); }
 
   /* ===== Thành phần giao diện ===== */
-  function thumb(p) {
-    return '<a class="post-thumb" href="' + postUrl(p) + '" role="img" aria-label="' + esc(p.title) +
-      '" style="background-image:url(\'' + esc(p.image) + '\')"></a>';
+    function thumb(p) {
+    return '<a class="post-thumb" href="' + postUrl(p) + '">' +
+      '<img src="' + esc(p.image) + '"' +
+      ' alt="' + esc(p.imageAlt || p.title) + '"' +
+      ' width="1200" height="800"' +
+      (p.featured
+        ? ' loading="eager"'
+        : ' loading="lazy"') +
+      ' decoding="async">' +
+      '</a>';
   }
 
   function metaHtml(p) {
@@ -217,10 +251,20 @@
       var t = b[0];
       var v = b[1];
       if (t === "p") return "<p>" + fmt(v) + "</p>";
-      if (t === "h2") {
+            if (t === "h2" || t === "h3") {
         h++;
-        toc.push({ id: "h-" + h, text: v });
-        return '<h2 id="h-' + h + '">' + esc(v) + "</h2>";
+
+        var headingId = "h-" + h;
+
+        toc.push({
+          id: headingId,
+          text: v,
+          level: t
+        });
+
+        return '<' + t + ' id="' + headingId + '">' +
+          esc(v) +
+          '</' + t + '>';
       }
       if (t === "ul" || t === "no") {
         return '<ul class="info-list' + (t === "no" ? " info-list--no" : "") + '">' +
@@ -243,14 +287,170 @@
       return "";
     }).join("");
 
-    var tocHtml = "";
+        var tocHtml = "";
+
     if (toc.length >= 3) {
-      tocHtml = '<nav class="post-toc" aria-label="Mục lục bài viết"><h4>Nội dung bài viết</h4>' +
-        toc.map(function (x) { return '<a href="#' + x.id + '">' + esc(x.text) + "</a>"; }).join("") + "</nav>";
+      tocHtml =
+        '<nav class="post-toc" aria-label="Mục lục bài viết">' +
+        '<p class="post-toc-title">Nội dung bài viết</p>' +
+
+        toc.map(function (x) {
+          var className = x.level === "h3"
+            ? "toc-h3"
+            : "toc-h2";
+
+          return '<a class="' + className +
+            '" href="#' + x.id + '">' +
+            esc(x.text) + '</a>';
+        }).join("") +
+
+        '</nav>';
     }
     return tocHtml + html;
   }
+  /* ===== SEO dong cho tung bai viet ===== */
 
+  function setPostMeta(attr, key, value) {
+    var selector = 'meta[' + attr + '="' + key + '"]';
+    var tag = document.head.querySelector(selector);
+
+    if (!tag) {
+      tag = document.createElement("meta");
+      tag.setAttribute(attr, key);
+      document.head.appendChild(tag);
+    }
+
+    tag.setAttribute("content", value);
+  }
+
+  function applyPostSEO(p) {
+    var site = "https://websitelunora.vercel.app/";
+    var url = new URL(postUrl(p), site).href;
+    var image = new URL(p.image, site).href;
+    var title = (p.seoTitle || p.title) + " | LUNORA";
+
+    /* Title va Meta Description */
+
+    document.title = title;
+
+    setPostMeta("name", "description", p.excerpt);
+    setPostMeta("name", "robots", "index, follow");
+
+    /* Canonical */
+
+    var canonical = document.head.querySelector(
+      'link[rel="canonical"]'
+    );
+
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.rel = "canonical";
+      document.head.appendChild(canonical);
+    }
+
+    canonical.href = url;
+
+    /* Open Graph */
+
+    setPostMeta("property", "og:type", "article");
+    setPostMeta("property", "og:title", title);
+    setPostMeta("property", "og:description", p.excerpt);
+    setPostMeta("property", "og:url", url);
+    setPostMeta("property", "og:image", image);
+    setPostMeta("property", "og:image:alt", p.title);
+        /* Twitter / X Card */
+
+    setPostMeta(
+      "name",
+      "twitter:card",
+      "summary_large_image"
+    );
+
+    setPostMeta(
+      "name",
+      "twitter:title",
+      title
+    );
+
+    setPostMeta(
+      "name",
+      "twitter:description",
+      p.excerpt
+    );
+
+    setPostMeta(
+      "name",
+      "twitter:image",
+      image
+    );
+
+    setPostMeta(
+      "name",
+      "twitter:image:alt",
+      p.imageAlt || p.title
+    );
+
+    setPostMeta(
+      "property",
+      "article:published_time",
+      p.date
+    );
+
+    setPostMeta(
+      "property",
+      "article:section",
+      catLabel(p.category)
+    );
+
+    /* Structured Data - BlogPosting */
+
+    var schema = document.getElementById("post-schema");
+
+    if (!schema) {
+      schema = document.createElement("script");
+      schema.id = "post-schema";
+      schema.type = "application/ld+json";
+      document.head.appendChild(schema);
+    }
+
+    schema.textContent = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+
+      headline: p.title,
+      description: p.excerpt,
+      image: [image],
+      datePublished: p.date,
+      inLanguage: "vi",
+
+      author: {
+        "@type":
+          p.author && p.author !== "LUNORA"
+            ? "Person"
+            : "Organization",
+
+        name: p.author || "LUNORA"
+      },
+
+      publisher: {
+        "@type": "Organization",
+        name: "LUNORA",
+        url: site,
+
+        logo: {
+          "@type": "ImageObject",
+          url: site + "assets/images/logo/logo.png"
+        }
+      },
+
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": url
+      }
+    });
+
+    return url;
+  }
   function initPost() {
     var root = $("post-root");
     if (!root) return;
@@ -270,15 +470,14 @@
       $("post-related-sec").hidden = true;
       $("read-progress").hidden = true;
       document.title = "Không tìm thấy bài viết | LUNORA";
+      setPostMeta("name", "robots", "noindex, follow");
       return;
     }
 
     var p = all[idx];
     var label = catLabel(p.category);
 
-    document.title = p.title + " | LUNORA";
-    var md = document.querySelector('meta[name="description"]');
-    if (md) md.setAttribute("content", p.excerpt);
+    var canonicalUrl = applyPostSEO(p);
 
     $("post-crumb").innerHTML =
       '<a href="index.html">Trang chủ</a> / <a href="blog.html">Tin tức</a> / ' +
@@ -292,7 +491,7 @@
       (older ? '<a class="next" href="' + postUrl(older) + '"><small>Bài cũ hơn →</small><strong>' + esc(older.title) + "</strong></a>" : "<span></span>") +
       "</div>";
 
-    var fbUrl = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(location.href);
+    var fbUrl = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(canonicalUrl);
 
     root.innerHTML =
       '<article class="post-article" id="post-article">' +
@@ -301,7 +500,14 @@
           "<h1>" + esc(p.title) + "</h1>" +
           '<div class="post-meta"><span>' + fmtDate(p.date) + "</span><span>" + readMin(p) + " phút đọc</span><span>Bởi " + esc(p.author || "LUNORA") + "</span></div>" +
         "</header>" +
-        '<div class="post-cover" role="img" aria-label="' + esc(p.title) + '" style="background-image:url(\'' + esc(p.image) + '\')"></div>' +
+          '<div class="post-cover">' +
+          '<img src="' + esc(p.image) + '"' +
+          ' alt="' + esc(p.imageAlt || p.title) + '"' +
+          ' width="1200" height="800"' +
+          ' loading="eager"' +
+          ' fetchpriority="high"' +
+          ' decoding="async">' +
+        '</div>' +
         '<div class="post-content">' + renderBody(p) + "</div>" +
         '<div class="post-share"><span>Chia sẻ</span>' +
           '<button type="button" class="share-btn" id="share-copy">Sao chép liên kết</button>' +
@@ -332,7 +538,7 @@
 
     /* ----- Nút sao chép liên kết ----- */
     $("share-copy").addEventListener("click", function () {
-      copyText(location.href).then(
+      copyText(canonicalUrl).then(
         function () { L.showToast("Đã sao chép liên kết bài viết"); },
         function () { L.showToast("Không sao chép được, hãy copy từ thanh địa chỉ"); }
       );

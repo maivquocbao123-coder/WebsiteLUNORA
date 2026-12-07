@@ -2423,3 +2423,79 @@ html { scroll-padding-top: 120px; }
   .post-nav .next { text-align: left; }
   .post-quote { font-size: 1.4rem; }
 }
+/* =========================================
+   LUNORA - TOI UU HINH ANH BLOG VA SEO
+   ========================================= */
+
+.post-thumb,
+.post-cover {
+  overflow: hidden;
+}
+
+.post-thumb img,
+.post-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.post-cover img {
+  border-radius: inherit;
+}
+/* ========================================
+   LUNORA - BLOG HEADING, TOC VA BUI
+   ======================================== */
+
+.post-content h3 {
+  font-family: inherit;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-top: 24px;
+  margin-bottom: 12px;
+  scroll-margin-top: 120px;
+}
+
+.post-content h2 {
+  scroll-margin-top: 120px;
+}
+
+.post-content strong {
+  font-weight: 600;
+}
+
+.post-content em {
+  font-style: italic;
+}
+
+.post-content u {
+  text-underline-offset: 3px;
+}
+
+.post-toc .post-toc-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.post-toc .toc-h2 {
+  display: block;
+}
+
+.post-toc .toc-h3 {
+  display: block;
+  padding-left: 20px;
+  font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+  .post-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .post-toc .toc-h3 {
+    padding-left: 14px;
+  }
+}
